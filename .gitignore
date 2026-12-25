@@ -1,0 +1,4 @@
+cache/
+fehler.log
+__pycache__/
+*.pyc
